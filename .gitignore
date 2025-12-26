@@ -1,0 +1,44 @@
+# =========================
+# SECURITY – MUST IGNORE
+# =========================
+*.key
+*.pem
+*.seed
+*.mnemonic
+*.private
+*.wallet
+*.keystore
+*.json.enc
+
+.env
+.env.*
+secrets.txt
+passwords.txt
+keys.txt
+
+# =========================
+# NOTES / TEMP FILES
+# =========================
+*.log
+*.tmp
+*.bak
+*.old
+
+# =========================
+# OFFICE FILES (optional)
+# =========================
+*.docx
+*.xlsx
+*.pptx
+*.pdf
+
+# =========================
+# OS / EDITOR JUNK
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+#.vscode/
+.idea/
+*.swp
